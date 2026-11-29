@@ -1,0 +1,4 @@
+model,val_roc_auc,val_pr_auc,best_params
+xgb,0.7806519206642311,0.5554811832079021,"{""learning_rate"": 0.05, ""max_depth"": 3}"
+rf,0.7802096785224342,0.5580965692732153,"{""max_depth"": 8, ""min_samples_leaf"": 2}"
+lr,0.7530854938255641,0.5068073872028953,"{""model__C"": 1.0}"
