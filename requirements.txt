@@ -1,0 +1,14 @@
+# Pinned to the versions used to train the saved models (models/training_config.json).
+# scikit-learn and xgboost must match exactly, otherwise models/*.joblib may not load.
+numpy==2.5.5
+pandas==3.0.5
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.2
+joblib==1.6.0
+
+# Running the notebooks
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.4.0

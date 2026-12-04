@@ -1,0 +1,4 @@
+model,roc_auc,roc_auc_ci_low,roc_auc_ci_high,pr_auc,pr_auc_ci_low,pr_auc_ci_high,brier,log_loss,val_roc_auc
+Logistic Regression,0.7486,0.7293,0.7672,0.517,0.4841,0.5506,0.1408,0.4486,0.7531
+Random Forest,0.7726,0.7546,0.7898,0.5554,0.523,0.5888,0.1356,0.4326,0.7802
+XGBoost,0.7763,0.7591,0.794,0.56,0.5267,0.5925,0.1349,0.4307,0.7807
