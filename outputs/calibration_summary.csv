@@ -1,0 +1,4 @@
+model,mean_predicted,observed_rate,max_bin_gap,top_bin_predicted,top_bin_observed
+Logistic Regression,0.221,0.221,0.04,0.657,0.658
+Random Forest,0.221,0.221,0.025,0.678,0.702
+XGBoost,0.221,0.221,0.034,0.713,0.711

@@ -1,0 +1,10 @@
+model,rule,threshold,precision,recall,f1,flag_rate,TP,FP,FN,TN,cost_per_1000_clients_5to1
+Logistic Regression,Default 0.5,0.5,0.656,0.298,0.41,0.101,297,156,698,3344,811.123
+Logistic Regression,Max F1 (val),0.29,0.499,0.544,0.52,0.241,541,543,454,2957,625.806
+Logistic Regression,Min cost 5:1 (val),0.15,0.354,0.726,0.476,0.454,722,1317,273,2183,596.663
+Random Forest,Default 0.5,0.5,0.675,0.37,0.478,0.121,368,177,627,3323,736.819
+Random Forest,Max F1 (val),0.32,0.545,0.523,0.533,0.212,520,435,475,3065,625.139
+Random Forest,Min cost 5:1 (val),0.18,0.402,0.686,0.507,0.378,683,1015,312,2485,572.859
+XGBoost,Default 0.5,0.5,0.677,0.357,0.467,0.117,355,169,640,3331,749.499
+XGBoost,Max F1 (val),0.31,0.539,0.534,0.536,0.219,531,455,464,3045,617.353
+XGBoost,Min cost 5:1 (val),0.17,0.383,0.732,0.503,0.423,728,1174,267,2326,558.176
