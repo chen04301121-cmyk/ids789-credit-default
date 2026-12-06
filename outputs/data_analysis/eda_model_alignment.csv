@@ -1,31 +1,31 @@
 feature,univariate_auc_train,direction,marginal_strength,xgb_shap_share,perm_auc_drop_xgb,perm_auc_drop_rf,perm_auc_drop_lr,marginal_rank,shap_rank,perm_rank_xgb,perm_rank_rf,perm_rank_lr,interpretation
-MAX_DELAY,0.711,higher value -> more default,0.711,0.16,0.01232,0.01173,0.01186,2,1,4,2,3,Agree: strongest EDA gradient (Fig. 6) and top SHAP feature
-PAY_1,0.69,higher value -> less default,0.69,0.1398,0.02203,0.02714,0.00425,3,2,1,1,12,Agree: September status (Fig. 2) is top-3 in every model
-N_MONTHS_DELAYED,0.729,higher value -> less default,0.729,0.1332,0.01734,0.00976,0.14291,1,3,2,3,1,Agree: strongest marginal signal; LR concentrates weight here
-BILL_AMT1,0.482,higher value -> more default,0.518,0.0764,0.01461,0.00414,0.00088,21,4,3,7,23,"Near-zero alone, 4th by SHAP: conditional / interaction effect"
-PAY_AMT2,0.393,higher value -> more default,0.607,0.0492,0.00381,0.00313,0.00411,9,5,6,8,13,
-UTIL_AVG,0.565,higher value -> more default,0.565,0.0475,0.00223,0.0044,0.005,16,6,13,6,9,"Weak alone (U-shape cancels), moderate in models: non-linear"
-UTIL_1,0.551,higher value -> less default,0.551,0.0472,0.00378,0.00294,0.00862,17,7,7,9,5,"Weak alone (U-shape cancels), moderate in models: non-linear"
-LIMIT_BAL,0.381,higher value -> less default,0.619,0.0419,0.00462,0.00656,0.01364,6,8,5,4,2,"Strong alone (Fig. 3), mid-ranked in models: overlaps with delay and utilization"
-PAY_AMT1,0.387,higher value -> more default,0.613,0.0406,0.00316,0.00495,0.00944,7,9,9,5,4,Moderate alone and in models: payment behavior (Fig. 8)
-PAY_AMT6,0.413,higher value -> more default,0.587,0.0351,0.00248,0.00215,0.00109,14,10,11,12,21,
-PAY_AMT4,0.41,higher value -> less default,0.59,0.0348,0.00248,0.00162,0.00183,13,11,11,13,18,
-PAY_AMT3,0.403,higher value -> more default,0.597,0.0345,0.00317,0.00269,-0.00032,11,12,8,10,29,
-MARRIAGE_2,0.481,higher value -> less default,0.519,0.028,0.00061,4e-05,0.00127,20,13,14,27,19,"Weak alone, 13th by SHAP; removed in recommended model"
-BILL_AMT2,0.489,higher value -> more default,0.511,0.0167,-0.00036,9e-05,0.00098,23,14,29,23,22,
-AGE,0.505,higher value -> less default,0.505,0.0145,2e-05,0.00016,0.0002,27,15,22,21,24,Weak alone and in models (Fig. 5)
-SEX_2,0.478,higher value -> less default,0.522,0.0136,0.00035,8e-05,0.00126,19,16,16,24,20,Weak alone and in models
-BILL_AMT3,0.49,higher value -> more default,0.51,0.0116,0.00051,-0.00011,-0.00235,24,17,15,29,30,
-BILL_AMT4,0.494,higher value -> more default,0.506,0.009,-7e-05,0.00038,0.00572,26,18,25,18,8,
-BILL_AMT6,0.502,higher value -> more default,0.502,0.009,-0.00077,0.00024,0.00354,29,18,30,19,15,
-PAY_2,0.641,higher value -> less default,0.641,0.0083,-0.0001,0.00269,0.00471,4,20,28,10,11,"Strong alone, low in models: redundant with delay summaries"
-EDUCATION_4,0.493,higher value -> less default,0.507,0.0083,0.00262,8e-05,0.00365,25,20,10,24,14,
-BILL_AMT5,0.496,higher value -> more default,0.504,0.0076,1e-05,0.00043,0.00226,28,22,23,17,17,
-PAY_6,0.591,higher value -> more default,0.591,0.007,0.00011,-0.00012,0.00649,12,23,20,30,6,
-PAY_AMT5,0.42,higher value -> more default,0.58,0.0067,-8e-05,0.00054,0.00013,15,24,26,16,25,
-PAY_5,0.601,higher value -> less default,0.601,0.0066,0.00029,0.00013,0.00319,10,25,17,22,16,
-EDUCATION_3,0.512,higher value -> less default,0.512,0.005,4e-05,6e-05,9e-05,22,26,21,26,26,
-PAY_4,0.611,higher value -> less default,0.611,0.0038,-9e-05,0.00055,0.00473,8,27,27,15,10,
-PAY_3,0.625,higher value -> less default,0.625,0.0031,0.00022,0.00072,0.00604,5,28,18,14,7,"Strong alone, low in models: redundant with delay summaries"
-EDUCATION_2,0.523,higher value -> more default,0.523,0.0008,0.0002,0.00024,3e-05,18,29,19,19,27,
-MARRIAGE_3,0.501,higher value -> less default,0.501,0.0002,-4e-05,-1e-05,2e-05,30,30,24,28,28,
+MAX_DELAY,0.711,higher value -> more default,0.711,0.16,0.01232,0.01336,0.01186,2,1,4,2,3,Agree: strongest EDA gradient (Fig. 6) and top SHAP feature
+PAY_1,0.69,higher value -> more default,0.69,0.1398,0.02203,0.02562,0.00425,3,2,1,1,12,Agree: September status (Fig. 2) is top-3 in every model
+N_MONTHS_DELAYED,0.729,higher value -> more default,0.729,0.1332,0.01734,0.00832,0.14291,1,3,2,3,1,Agree: strongest marginal signal; LR concentrates weight here
+BILL_AMT1,0.482,higher value -> less default,0.518,0.0764,0.01461,0.00286,0.00088,21,4,3,7,23,"Near-zero alone, 4th by SHAP: conditional / interaction effect"
+PAY_AMT2,0.393,higher value -> less default,0.607,0.0492,0.00381,0.00226,0.00411,9,5,6,10,13,
+UTIL_AVG,0.565,higher value -> more default,0.565,0.0475,0.00223,0.00396,0.005,16,6,13,6,9,"Weak alone (U-shape cancels), moderate in models: non-linear"
+UTIL_1,0.551,higher value -> more default,0.551,0.0472,0.00378,0.00249,0.00862,17,7,7,8,5,"Weak alone (U-shape cancels), moderate in models: non-linear"
+LIMIT_BAL,0.381,higher value -> less default,0.619,0.0419,0.00462,0.00676,0.01364,6,8,5,4,2,"Strong alone (Fig. 3), mid-ranked in models: overlaps with delay and utilization"
+PAY_AMT1,0.387,higher value -> less default,0.613,0.0406,0.00316,0.00472,0.00944,7,9,9,5,4,Moderate alone and in models: payment behavior (Fig. 8)
+PAY_AMT6,0.413,higher value -> less default,0.587,0.0351,0.00248,0.00224,0.00109,14,10,11,11,21,
+PAY_AMT4,0.41,higher value -> less default,0.59,0.0348,0.00248,0.00182,0.00183,13,11,11,13,18,
+PAY_AMT3,0.403,higher value -> less default,0.597,0.0345,0.00317,0.00195,-0.00032,11,12,8,12,29,
+MARRIAGE_2,0.481,higher value -> less default,0.519,0.028,0.00061,3e-05,0.00127,20,13,14,28,19,"Weak alone, 13th by SHAP; removed in recommended model"
+BILL_AMT2,0.489,higher value -> less default,0.511,0.0167,-0.00036,0.00079,0.00098,23,14,29,14,22,
+AGE,0.505,higher value -> more default,0.505,0.0145,2e-05,0.00022,0.0002,27,15,22,19,24,Weak alone and in models (Fig. 5)
+SEX_2,0.478,higher value -> less default,0.522,0.0136,0.00035,0.00014,0.00126,19,16,16,22,20,Weak alone and in models
+BILL_AMT3,0.49,higher value -> less default,0.51,0.0116,0.00051,0.00013,-0.00235,24,17,15,23,30,
+BILL_AMT6,0.502,higher value -> more default,0.502,0.009,-0.00077,-3e-05,0.00354,29,18,30,30,15,
+BILL_AMT4,0.494,higher value -> less default,0.506,0.009,-7e-05,0.00078,0.00572,26,18,25,15,8,
+PAY_2,0.641,higher value -> more default,0.641,0.0083,-0.0001,0.00237,0.00471,4,20,28,9,11,"Strong alone, low in models: redundant with delay summaries"
+EDUCATION_4,0.493,higher value -> less default,0.507,0.0083,0.00262,7e-05,0.00365,25,20,10,25,14,
+BILL_AMT5,0.496,higher value -> less default,0.504,0.0076,1e-05,0.00042,0.00226,28,22,23,17,17,
+PAY_6,0.591,higher value -> more default,0.591,0.007,0.00011,0.00013,0.00649,12,23,20,23,6,
+PAY_AMT5,0.42,higher value -> less default,0.58,0.0067,-8e-05,0.00039,0.00013,15,24,26,18,25,
+PAY_5,0.601,higher value -> more default,0.601,0.0066,0.00029,0.00022,0.00319,10,25,17,19,16,
+EDUCATION_3,0.512,higher value -> more default,0.512,0.005,4e-05,-2e-05,9e-05,22,26,21,29,26,
+PAY_4,0.611,higher value -> more default,0.611,0.0038,-9e-05,0.00019,0.00473,8,27,27,21,10,
+PAY_3,0.625,higher value -> more default,0.625,0.0031,0.00022,0.00058,0.00604,5,28,18,16,7,"Strong alone, low in models: redundant with delay summaries"
+EDUCATION_2,0.523,higher value -> more default,0.523,0.0008,0.0002,7e-05,3e-05,18,29,19,25,27,
+MARRIAGE_3,0.501,higher value -> more default,0.501,0.0002,-4e-05,5e-05,2e-05,30,30,24,27,28,
