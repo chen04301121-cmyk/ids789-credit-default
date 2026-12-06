@@ -212,7 +212,7 @@ The project uses `random_state = 42` for reproducibility. A complete execution s
 
 The UCI *Default of Credit Card Clients* dataset contains 30,000 original records from a Taiwanese credit card issuer in 2005.
 
-After removing 35 duplicate records, the analytical sample contains 29,965 observations.
+As a preprocessing decision, 35 records with identical values across all non-ID columns were removed, leaving 29,965 observations for analysis. Because distinct clients may share identical observed characteristics, this deduplication rule is treated as a modeling assumption rather than a confirmed identification of duplicate clients.
 
 The target variable, `default`, indicates whether the client defaults on the payment due in the following month.
 
