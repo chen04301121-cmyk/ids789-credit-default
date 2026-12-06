@@ -1,0 +1,62 @@
+variable,group,n,defaults,default_rate
+Months delayed (of 6),0,19918,2333,0.1171
+Months delayed (of 6),1,4405,1316,0.2988
+Months delayed (of 6),2,1899,736,0.3876
+Months delayed (of 6),3,1154,587,0.5087
+Months delayed (of 6),4,951,545,0.5731
+Months delayed (of 6),5,298,171,0.5738
+Months delayed (of 6),6,1340,942,0.703
+Worst repayment status (6 months),-2,2100,283,0.1348
+Worst repayment status (6 months),-1,3082,454,0.1473
+Worst repayment status (6 months),0,14736,1596,0.1083
+Worst repayment status (6 months),1,1668,418,0.2506
+Worst repayment status (6 months),2,7187,3130,0.4355
+Worst repayment status (6 months),3+,1192,749,0.6284
+September repayment status,No delay,23169,3206,0.1384
+September repayment status,1 month,3667,1248,0.3403
+September repayment status,2+ months,3129,2176,0.6954
+Credit limit | Not late in September,<=50k,5183,1033,0.1993
+Credit limit | Not late in September,50-200k,9808,1332,0.1358
+Credit limit | Not late in September,>200k,8178,841,0.1028
+Credit limit | Late in September,<=50k,2490,1406,0.5647
+Credit limit | Late in September,50-200k,2876,1446,0.5028
+Credit limit | Late in September,>200k,1430,572,0.4
+Credit limit (3 groups),<=50k,7673,2439,0.3179
+Credit limit (3 groups),50-200k,12684,2778,0.219
+Credit limit (3 groups),>200k,9608,1413,0.1471
+"Utilization, September (UTIL_1)",<=0,2568,638,0.2484
+"Utilization, September (UTIL_1)",0-25%,11435,1922,0.1681
+"Utilization, September (UTIL_1)",25-50%,3588,780,0.2174
+"Utilization, September (UTIL_1)",50-75%,3579,929,0.2596
+"Utilization, September (UTIL_1)",75-100%,6680,1725,0.2582
+"Utilization, September (UTIL_1)",>100%,2115,636,0.3007
+"Utilization, 6-month average (UTIL_AVG)",<=0,1041,363,0.3487
+"Utilization, 6-month average (UTIL_AVG)",0-25%,13310,2216,0.1665
+"Utilization, 6-month average (UTIL_AVG)",25-50%,4555,905,0.1987
+"Utilization, 6-month average (UTIL_AVG)",50-75%,4878,1224,0.2509
+"Utilization, 6-month average (UTIL_AVG)",75-100%,5544,1704,0.3074
+"Utilization, 6-month average (UTIL_AVG)",>100%,637,218,0.3422
+September payment / August bill,Paid nothing,2219,1165,0.525
+September payment / August bill,Paid <10%,12692,2707,0.2133
+September payment / August bill,Paid 10-99%,5090,1071,0.2104
+September payment / August bill,Paid in full,6819,948,0.139
+September payment / August bill,No positive bill,3145,739,0.235
+September bill (NT$),<=0,2568,638,0.2484
+September bill (NT$),0-10k,8252,1785,0.2163
+September bill (NT$),10-50k,9639,2282,0.2367
+September bill (NT$),50-150k,6767,1375,0.2032
+September bill (NT$),>150k,2739,550,0.2008
+Sex,Female,18091,3761,0.2079
+Sex,Male,11874,2869,0.2416
+Education,Graduate school,10563,2032,0.1924
+Education,High school,4915,1237,0.2517
+Education,Others,468,33,0.0705
+Education,University,14019,3328,0.2374
+Marital status,Married,13643,3201,0.2346
+Marital status,Others,377,89,0.2361
+Marital status,Single,15945,3340,0.2095
+Age group,21-30,10997,2470,0.2246
+Age group,31-40,10702,2188,0.2044
+Age group,41-50,5997,1395,0.2326
+Age group,51-60,1997,504,0.2524
+Age group,61+,272,73,0.2684
