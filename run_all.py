@@ -28,6 +28,7 @@ STEPS = [
     ["notebooks/02_eda.ipynb"],
     ["notebooks/03_model_training.ipynb"],
     ["notebooks/04_model_comparison.ipynb"],
+    ["notebooks/05_data_analysis.ipynb"],
 ]
 
 
