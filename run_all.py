@@ -1,17 +1,36 @@
 """
 Rebuild the whole project from the raw data, in order:
 
-    1. src/prepare_data.py              -> data/processed/
+    1. src/prepare_data.py
+       -> data/processed/
+
     2. notebooks/01_data_quality.ipynb
-    3. notebooks/02_eda.ipynb           -> figures/
-    4. notebooks/03_model_training.ipynb -> models/, outputs/, figures/model_training/
-    5. notebooks/04_model_comparison.ipynb -> outputs/, figures/model_comparison/
+       -> data quality audit
 
-Each notebook is executed in place, so its saved outputs match the files on disk.
+    3. notebooks/02_eda.ipynb
+       -> figures/fig1-fig5
 
-Run from the repo root, inside the project environment:
-    python run_all.py               # everything
-    python run_all.py --from 4      # only step 4 onward (e.g. after editing notebook 04)
+    4. notebooks/03_model_training.ipynb
+       -> models/, outputs/, figures/model_training/
+
+    5. notebooks/04_model_comparison.ipynb
+       -> outputs/, figures/model_comparison/
+
+    6. notebooks/05_data_analysis.ipynb
+       -> outputs/data_analysis/, figures/data_analysis/
+
+Each notebook is executed in place, so its saved outputs
+match the files generated on disk.
+
+Run from the repository root in the project environment:
+
+    python run_all.py
+    python run_all.py --from 4
+    python run_all.py --from 5
+    python run_all.py --from 6
+
+The --from argument specifies the numbered pipeline step
+from which execution should begin.
 """
 
 import argparse
@@ -51,7 +70,15 @@ def run(path):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--from", dest="start", type=int, default=1, help="step number to start from (1-5)")
+    parser.add_argument(
+        "--from",
+        dest="start",
+        type=int,
+        default=1,
+        choices=range(1, len(STEPS) + 1),
+        metavar="{1,2,3,4,5,6}",
+        help="pipeline step to start from (1-6)"
+    )
     args = parser.parse_args()
     for step, (path,) in enumerate(STEPS, start=1):
         if step >= args.start:
