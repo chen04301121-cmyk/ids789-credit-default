@@ -1,0 +1,3 @@
+outcome,n,share_not_late_in_sept,share_never_late_6m,mean_months_delayed,median_credit_limit,mean_predicted_prob
+Caught (TP),709,0.296,0.141,2.794,80000.0,0.507
+Missed (FN),286,0.958,0.923,0.084,140000.0,0.114
